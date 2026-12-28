@@ -12,9 +12,12 @@ Save the HTML file and open it locally. Adjust the nominal drive from 2 to 5 MHz
 
 **A. López-García & J. Cerrillo** · *Full qubit control of the double quantum transition in NV centers for low-field or high-frequency sensing*. EPJ Quantum Technology **12**, 52 (2025).
 
-[Final article · PDF](article.pdf) · [Publisher](https://doi.org/10.1140/epjqt/s40507-025-00358-x) · [Research notebooks](research-code.zip) · [Figure data](figure-data.zip) · [Zenodo record](https://zenodo.org/records/23022739)
+[Final article · PDF](article.pdf) · [Publisher](https://doi.org/10.1140/epjqt/s40507-025-00358-x) · [Seven runnable notebooks](NOTEBOOKS.md) · [Historical archive](research-code.zip) · [Figure data](figure-data.zip) · [Zenodo record](https://zenodo.org/records/23022739)
 
-The article and figure-data archive are unmodified, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the article for individual third-party credits. The research-code archive contains seven historical notebooks from the project. Filenames were normalized and outputs, metadata, prose, empty cells and a syntactically incomplete cell were removed. These are working notebooks with intermediate filenames and alternative calculations. They have not been validated end to end. Use the standalone simulator below for a clean installation.
+The article and figure-data archive are unmodified, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the article for individual third-party credits. The research-code archive contains seven historical notebooks from the project. Filenames were normalized and outputs, metadata, prose, empty cells and a syntactically incomplete cell were removed. The seven [runnable editions](NOTEBOOKS.md) completed **184 code cells** in isolated Jupyter kernels. They include one new setup cell. The revised NV-ERC solver checks all **8,400** populations in Figure 8 against the deposited table. See the [execution record and numerical changes](NOTEBOOKS.md#execution-record) for scope and limitations.
+
+    python -m pip install -r requirements-notebooks.txt
+    python check_notebooks.py
 
 Run **python verify_data.py** with the archive beside it to check the Fig. 5 timing identity and normalization of three population tables. Across 104,565 population rows the maximum residual is about 0.000001, consistent with CSV rounding. This is a data consistency check, not an independent reproduction of all figures.
 
@@ -74,3 +77,4 @@ The last command regenerates both figures in the working directory. Tests compar
 ## Research context
 
 This independent implementation follows Eqs. (1)–(4) and (9) of [López-García et al., EPJ Quantum Technology 12, 52 (2025)](https://doi.org/10.1140/epjqt/s40507-025-00358-x) ([preprint](https://arxiv.org/abs/2407.17461)). The comparison and robustness scan here are illustrative simulations. No experimental data or unpublished laboratory code is included.
+
