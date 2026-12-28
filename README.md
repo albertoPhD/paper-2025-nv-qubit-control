@@ -8,6 +8,16 @@
 
 Save the HTML file and open it locally. Adjust the nominal drive from 2 to 5 MHz and the amplitude error from −10% to +10%. All 147 settings are precomputed with NumPy. The explorer makes no network requests.
 
+## Published paper and original research materials
+
+**A. López-García & J. Cerrillo** · *Full qubit control of the double quantum transition in NV centers for low-field or high-frequency sensing*. EPJ Quantum Technology **12**, 52 (2025).
+
+[Final article · PDF](article.pdf) · [Publisher](https://doi.org/10.1140/epjqt/s40507-025-00358-x) · [Research notebooks](research-code.zip) · [Figure data](figure-data.zip) · [Zenodo record](https://zenodo.org/records/23022739)
+
+The article and figure-data archive are unmodified, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the article for individual third-party credits. The research-code archive contains seven historical notebooks from the project. Filenames were normalized and outputs, metadata, prose, empty cells and a syntactically incomplete cell were removed. These are working notebooks with intermediate filenames and alternative calculations. They have not been validated end to end. Use the standalone simulator below for a clean installation.
+
+Run **python verify_data.py** with the archive beside it to check the Fig. 5 timing identity and normalization of three population tables. Across 104,565 population rows the maximum residual is about 0.000001, consistent with CSV rounding. This is a data consistency check, not an independent reproduction of all figures.
+
 ## What the curves measure
 
 At a Zeeman shift of 1 MHz and a nominal drive of 3 MHz, both protocols start in the spin-zero state. A selective π pulse targets the +1 transition using its isolated two-level calibration. NV-ERC drives at the zero-field splitting D and aims to empty the spin-zero state into a coherent superposition.
